@@ -4,21 +4,9 @@
 
 <h1 align="center">DIY Open Source MSLA 3D Printer</h1>
 
-<table align="center">
-  <tr>
-    <td rowspan="2">
-      <img src="resources/irl.jpg">
-    </td>
-    <td>
-      <img src="resources/123.jpg" height="300">
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="resources/benchy.jpg" width="100%">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="resources/main.jpg" width="100%" />
+</p>
 
 ## Description
 
